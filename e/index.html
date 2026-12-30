@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Mement</title>
+<style>
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#faf8f4;color:#1d1b18;font:17px/1.7 -apple-system,"Hiragino Sans","Apple SD Gothic Neo","Noto Sans JP","Noto Sans KR","Segoe UI",sans-serif}
+main{max-width:520px;margin:0 auto;padding:22vh 20px 60px}
+:lang(ko){word-break:keep-all}
+p{margin:0 0 18px}
+label{display:block;font-size:15px;margin:0 0 6px;color:#5d574e}
+input{font:inherit;width:100%;padding:11px 12px;border:1px solid #b9b1a4;border-radius:8px;background:#fff;color:inherit}
+button{font:inherit;margin-top:12px;padding:10px 22px;border:0;border-radius:8px;background:#1f3a5f;color:#fff;cursor:pointer}
+input:focus-visible,button:focus-visible{outline:3px solid #7fa0c8;outline-offset:2px}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+<p id="m" role="status"></p>
+<form id="f" hidden><label id="l" for="c"></label><input id="c" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false"><button id="g"></button></form>
+<noscript>This page needs JavaScript to open. / このページを開くにはJavaScriptが必要です。 / 이 쪽을 열려면 자바스크립트가 필요합니다.</noscript>
+</main>
+<script>
+(function(){
+var K={"0844b27df71a2b30": "PwA9MCvozYTzCO1tr93Em7bVO+eM9SJgovSbEAk1E/EEXERR+munccjcJdiqt7BLTs5Kodq82T4W7lnK", "0b165a9d04ce3ea9": "+o06OHVv2gxkX5DYIrzhJlv+rMgGKNk6ouUL1NG6DVt7txpP9VAN6QY6g1mavqDa85/dl3WkaQSNwmCw", "124781851fe0f235": "RB4PGqQeFERnImGy9+VunUiSPbEPOf4MShQKHCcQHmcyYWdYU8R/Q5FvqNgDv/joHLqRylayFsddTzOC", "1bda8a620a8c6a63": "0h4N0uUCDm7E4zjo+jLlrqa1U36q01M6HYH5MZ3/zqktfoGva0dq9i+ZO9UnHsQB6OX0LfSJ9bLWfUEu", "1c322fc8730f3d4c": "p9k5Yq+eClHrfRrL6VWCy08r6RAGMoK7pywLFbRfuZfhBCiCaptlxk1PCFRL+l8FZhMed4JEXFXTS69L", "317ff14b60543331": "4E/JtGfJOndRtDE3a7B/jRSi3vqSI289/W7pqPedte3Rm4QXSgqa5PN4+AiEy9GwcWFb7nt7EvatCnws", "38a6f01012ea570e": "C2bgIPyE3rTWVCs3N0M6gU9deN8sjRrwjhK3eMESpEHSReuo4NdEAMP2drbLQ/hJJJjLNrAoig3GIt1Y", "38f7ddb10dbf9c8a": "PYb3V6l7nOxrky1bLLrncptqeWvUi/P3Uke8xFecFxwniVBtzjUDbDpAaBbMSmeTo+8k312urizy19xG", "3e1c3b4c8feb232b": "fwS7wd+iqspUDCIIenep0CPn00g+PYSdbXqd2vfguy2Ttd3OlYks9mc32XAYMKrgqVeL2wfszP4bUxCh", "426f92b3d0f40f32": "pE/W3qLYgnJo/ocL9W0ks7qv81uS0Ywjbo4/3lvp5asMp6rUJEgyf5TcI2rd7A9XeIemmAVz1P3x3s+j", "4315a390bab59e1c": "hjuSvED917U6JDT/TGnJ+mOt7+PwQ6gSfnKPlEg6g+qzVU8qhPDTqXiKraMLD4KItcMEUrE4B+b1doOh", "525871a389328134": "wQGlE25Kp4b2sVcF3vz0vdKiJhBR1xnA4oTMxh0PMgmm7XNXhRNqEiky8DWOIdEaXnyFA/+EpCIWckK2", "5c1c063b427070a3": "xZT7YDO+Ks/c9R2cDUGTwE1MEly3n+AwU231BVyBZrULKgsScvtoZOynKv0Z+AI0eOaNA2l89ZPWxMHY", "60dabe2ea3ee72b6": "UOxcT9oDWrPaRB3PiTjid5d0JuK2lLMwhRG2A2w1q7alscjiZ9IkmDmkm5wvEruUdjYLUqtl5cAgDQ2L", "69a0f350f55e2428": "R8nKS6eelDy0DQKGyklC+IPB7Gl7Z82L80O/ZSm6uLQo4qPlg3+yBqUSvJssfF7tStsEMzMd8/tylQ5C", "6dda319df90c6091": "J/Y0S0goMH/0SFXKBTy6TE9jQHwhNU281i+hA+6j7EEenErkVapX+ZCBr8i2DflGpZU2GPQCxcCcgMlr", "6e0f2b9fb9a7c4c9": "YZaPnXnyyjoAjW4lmNnL3aW7QnblYXlwI/KELUxIWCDz8Icc60O45XvW6swAOUh9aHmHzqtVTNJBKn8M", "8e65287dc0345427": "2hHzFvhdKCEP7pNmYGW95K7IDIV1mA4xPUZreu3yiaPebA8NPL2n0sIqAVD8MWABhfvnpazS2LVW4b/s", "8fda086c71fae887": "WfSQySvb1qrpxcDCwi2aORakHSnr5MbLWoKVywyZ0vzMhBXxDyMgcQxHZg96ce0RuXYDLQTuH8+13i+W", "94cd0835e6a655fb": "1B+1fgnDeOVwhBthYBD4Ezet8088w4+ueaW1p5fjNYBWkEx/1vuo19A4jLIfZ6Y4458HYQmpIj5g8Lb3", "9d0306b68bab580c": "MBwten388nLAd9t5EcMl3kOvO9V/5540TQ0SanNMvLmjF6RskCbELY/TCrlCn/v04fHXCLUNQW/035n4", "ace3cdcab4796936": "CFVzAKqdzID8ikwDUNoj5v3M2NYV5Ay3LOmSVjfITDcVYWhExcSk+Fk9z2qxTjoqF6nmO+wxWtGRSLYA", "b8570db10c4476f2": "AlOCsIS5IhfZTunUWEUII/uhXSsM43j239vt/gBngxCDpmfzBNUgMgEZtX2SGQUvni5K4TyTNfbspWMl", "c3f1415dc0f7ea2d": "crqHpW+UP0D4Tgs/VgykpOf1SEXpUlp+OWLMzcapAaDTn6CxPFpFI5146AwnOMsSXku9thX/hJMNA3hb", "c477cd7d64c5a92c": "NYd36Eql8DchUFcrY9zkQ5uk6NINNLzURuU3LDWFMd/m+Dcf9Zxe1hpVeE01DTIBxcle14cX65odgnL6", "d8719c560fc25148": "qY28BlabJGAN1UIGs0b3iq9luoHLNPaPHQP8AcPt3wcVLxNnNThbZhBpV2ZFjkjFbWUrgPd/BNH/DGen", "d976447868a8e360": "tMbF1TqYLy3Oqe04oRbcdEk+z6CSYaU+Z7sTaZ3JYeuEUZ9lIYQ9DD2muyX5dr3yWMBIQjTMXzgH0Ppm", "d99f1dea83a32415": "4SzToDVW1jiuGDwcaH0INjkVkgoxjcXGn9l2RyZYmkoOBNjKXouumXIVXHQwu+8mHcXUsemSoKSRrCXf", "dd377c2da099e6fb": "JiPBR2dZosf540oCwE3tM89wpx/qqbQsm3UNTQ02bCsEeLUTv3w1nDtwHuMpEXOFr1A5UZR0cwUoDUwz", "ea3a263b117aa8aa": "GxDy4i7BBiHBxR1dj3FwY5WYJlzAXkakBlZvI++eujjE8IGY1Be7joq1ZlE0mke+jdR08GrLYSdwLARK", "f155fc53379eb8b6": "TDaRYRrPeXd2Q6XN8WOu3e2WDVPUsO2cnuniEJglB3L+sbEzZcwAlAgV+nT4qHzMNVVMxjFA9f5tUrq2", "fa24956a4ae9577f": "nhVYRaK1iyx/g8Ib98SOfDAu4rpuY6FFAMKDBn9wl68RVhZk/J7rdZbq/c1TrV9/Fq+XPX83cSvTGjzc"};
+var T={
+en:{o:'Opening…',n:'This page is for people we have written to. Please paste the link from the letter, or its last 16 characters.',b:'That does not open this page. Please check it against the letter, or reply to the letter.',x:'The page could not be loaded. Please check your connection and try again.',l:'Link from the letter',g:'Open'},
+ja:{o:'開いています…',n:'お手紙を差し上げた方のためのページです。お手紙にあるリンク、またはその末尾の16文字を入力してください。',b:'このリンクでは開けませんでした。お手紙のリンクをもう一度お確かめいただくか、お手紙にご返信ください。',x:'読み込めませんでした。通信の状態をご確認のうえ、もう一度お試しください。',l:'お手紙にあるリンク',g:'開く'},
+ko:{o:'여는 중입니다…',n:'편지를 드린 분께 보여 드리는 쪽입니다. 편지에 있는 주소를 붙여 넣거나 그 끝 열여섯 글자를 적어 주십시오.',b:'이 주소로는 열리지 않습니다. 편지의 주소를 다시 확인하시거나 편지에 답장해 주십시오.',x:'불러오지 못했습니다. 연결을 확인하고 다시 눌러 주십시오.',l:'편지에 있는 주소',g:'열기'}};
+var $=function(i){return document.getElementById(i)},E=new TextEncoder();
+var h=(location.hash||'').slice(1),p=h.match(/^(ja|en|ko)(?:\.(.*))?$/),nl=(navigator.language||'en').slice(0,2);
+var L=p?p[1]:(T[nl]?nl:'en'),code=p?(p[2]||''):h;
+document.documentElement.lang=L;$('l').textContent=T[L].l;$('g').textContent=T[L].g;
+function say(k,form){$('m').textContent=T[L][k];$('f').hidden=!form}
+function norm(s){try{s=decodeURIComponent(s)}catch(e){}s=s.slice(s.lastIndexOf('#')+1).trim().replace(/^(ja|en|ko)\./i,'').toLowerCase().normalize('NFKC').replace(/[^0-9a-z]/g,'');return (s.match(/.{1,4}/g)||[]).join('-')}
+function bytes(b){var s=atob(b),a=new Uint8Array(s.length);for(var i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return a}
+function sha(s){return crypto.subtle.digest('SHA-256',E.encode(s))}
+function dec(raw,buf){return crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']).then(function(k){return crypto.subtle.decrypt({name:'AES-GCM',iv:buf.subarray(0,12)},k,buf.subarray(12))})}
+function open_(c){
+ c=norm(c);if(!c)return say('n',true);
+ say('o',false);
+ sha('mement-e-id|'+c).then(function(d){
+  var id=Array.prototype.map.call(new Uint8Array(d),function(x){return ('0'+x.toString(16)).slice(-2)}).join('').slice(0,16);
+  if(!Object.prototype.hasOwnProperty.call(K,id)){$('c').value=c;return say('b',true)}
+  return sha('mement-e-wrap|'+c).then(function(w){return dec(w,bytes(K[id]))}).then(function(ck){
+   return fetch('b',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.arrayBuffer()}).then(function(b){return dec(ck,new Uint8Array(b))})
+  }).then(function(t){
+   var o=JSON.parse(new TextDecoder().decode(t)),s=o.h;
+   Object.keys(o.f).forEach(function(n){
+    var ty=/\.mp4$/.test(n)?'video/mp4':/\.png$/.test(n)?'image/png':'image/jpeg';
+    s=s.split('m/'+n).join(URL.createObjectURL(new Blob([bytes(o.f[n])],{type:ty})))});
+   window.__code=c;window.__lang=L;
+   document.open();document.write(s);document.close();
+  })
+ }).catch(function(){$('c').value=c;say('x',true)});
+}
+$('f').addEventListener('submit',function(e){e.preventDefault();open_($('c').value)});
+open_(code);
+})();
+</script>
+</body>
+</html>
